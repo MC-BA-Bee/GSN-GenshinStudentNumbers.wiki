@@ -4,7 +4,9 @@ Welcome to the GenshinStudentNumbers wiki!
 
 Here is the update log：
 
+=2024/04/05 20:00 Update Content=  
 
+In this update, we have added an account system to the "Student ID Prayer" program, Travelers can click on the "X" in the upper right corner of the main prayer interface to switch accounts. (At present, we have not added a password function. Please ignore the password box on the input interface.)
 
 =2024/01/21 04:00 Update Content=
 

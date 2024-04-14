@@ -2,7 +2,8 @@ Welcome to the GenshinStudentNumbers wiki!
 
 
 
-Here is the update log：
+Here is the update log： 
+
 =2024/04/13 18:00=Updated content
 
 Optimized image format to reduce storage space for the package, and optimized a range of user experiences.

@@ -3,6 +3,15 @@ Welcome to the GenshinStudentNumbers wiki!
 
 
 Here is the update log：
+=2024/04/13 18:00=Updated content
+
+Optimized image format to reduce storage space for the package, and optimized a range of user experiences.
+
+
+
+=2024/04/13 8:00=Updated content
+
+After a week of running, we found that when using the. qyl format to store data, the main program was affected due to Windows virus reporting, in version 4.5.4, we will reuse the. txt file for storage data
 
 =2024/04/05 20:00 Update Content=  
 
